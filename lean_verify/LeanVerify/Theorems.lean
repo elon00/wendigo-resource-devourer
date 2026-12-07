@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms wendigo_resource_devourer_reentrancy_blocked
+#print axioms wendigo_resource_devourer_underpaid_rejected
+#print axioms wendigo_resource_devourer_zero_owner_rejected
+#print axioms wendigo_resource_devourer_mint_preserves_cap
+#print axioms wendigo_resource_devourer_mint_conserves_supply_diff
+end LeanVerify
